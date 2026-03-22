@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Lab6/Menu.unity
+    guid: 1beddae47f49f7c49b798930146e2585
+  - enabled: 1
+    path: Assets/Scenes/Lab6/Game.unity
+    guid: 1979a87a3178510468694c3d40e0fb24
+  - enabled: 0
+    path: Assets/Scenes/Lab5/Game.unity
+    guid: ef13aca50c70e41489c19eacac7df6ba
+  - enabled: 0
+    path: Assets/Scenes/Lab4/Menu.unity
+    guid: 96bee5ec921852440beb79a5ee66c47a
+  - enabled: 0
+    path: Assets/Scenes/Lab4/Game.unity
+    guid: f5e88ce9b02118a4da5b71466fe828e2
+  - enabled: 0
+    path: Assets/Scenes/Lab3/Menu.unity
+    guid: 892f872711f6d4044be48dec08588eb4
+  - enabled: 0
+    path: Assets/Scenes/Lab3/Game.unity
+    guid: 4cfd7f3ce24c9b145a78028a1ccc8799
+  - enabled: 0
+    path: Assets/Scenes/Lab2/Menu.unity
+    guid: 8dc53dd463fca7e46983caf0f7cde3f2
+  - enabled: 0
+    path: Assets/Scenes/Lab2/Game.unity
+    guid: dfc30d12b5c672d419ec8bd82826430c
+  - enabled: 0
+    path: Assets/Scenes/Lab1/Menu.unity
+    guid: 01a42b5cb2f39e249b0a6f6e3b1f02ad
+  - enabled: 0
+    path: Assets/Scenes/Lab1/Game.unity
+    guid: 555f0628190210f4b827ed2580025622
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
